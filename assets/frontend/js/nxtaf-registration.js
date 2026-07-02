@@ -1,7 +1,13 @@
+/**
+ * Frontend registration interactions.
+ *
+ * @package NXT_Affiliate
+ */
+
 ( function ( $ ) {
     'use strict';
 
-    const config = window.nxtafRegistration || {};
+    const config  = window.nxtafRegistration || {};
     const strings = config.strings || {};
 
     function isValidEmail( value )
@@ -64,15 +70,18 @@
                 $form.find('.nxtaf-other-details').toggleClass('nxtaf-is-hidden', ! isOtherSelected);
             }
 
-            $form.on(
-                'change', 'input[name="promotion_methods[]"]', function () {
-                    toggleOtherField();
-                } 
-            );
+                $form.on(
+                    'change',
+                    'input[name="promotion_methods[]"]',
+                    function () {
+                        toggleOtherField();
+                    }
+                );
 
             $form.on(
-                'submit', function ( event ) {
-                    let isValid = true;
+                'submit',
+                function ( event ) {
+                    let isValid          = true;
                     const requiredFields = [ 'full_name', 'email', 'gender', 'state_county', 'country_region' ];
 
                     clearErrors();
@@ -85,13 +94,13 @@
                                   isValid = false;
                                   setError($field, strings.required || 'This field is required.');
                             }
-                        } 
+                        }
                     );
 
                     const emailValue = $.trim($form.find('[name="email"]').val());
                     if (emailValue && ! isValidEmail(emailValue) ) {
-                        isValid = false;
-                        setError($form.find('[name="email"]'), strings.email || 'Enter a valid email address.');
+                         isValid = false;
+                         setError($form.find('[name="email"]'), strings.email || 'Enter a valid email address.');
                     }
 
                     const urlValue = $.trim($form.find('[name="website_profile_url"]').val());
@@ -111,8 +120,8 @@
                     }
 
                     if (! $form.find('[name="terms_accepted"]').is(':checked') ) {
-                           isValid = false;
-                           setError($form.find('[name="terms_accepted"]'), strings.terms || 'You must accept the terms and conditions.');
+                        isValid = false;
+                        setError($form.find('[name="terms_accepted"]'), strings.terms || 'You must accept the terms and conditions.');
                     }
 
                     if (! isValid ) {
@@ -120,11 +129,11 @@
                         return;
                     }
 
-                    $submitButton.prop('disabled', true).addClass('is-busy').text(strings.submitting || 'Submitting...');
-                } 
+                            $submitButton.prop('disabled', true).addClass('is-busy').text(strings.submitting || 'Submitting...');
+                }
             );
 
             toggleOtherField();
-        } 
+        }
     );
 }( jQuery ) );

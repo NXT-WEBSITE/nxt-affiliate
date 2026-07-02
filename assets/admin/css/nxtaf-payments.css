@@ -1,0 +1,570 @@
+.nxtaf-payments-page,
+.nxtaf-payments-shell {
+    max-width: 100%;
+}
+
+.nxtaf-payments-page .wp-heading-inline,
+.nxtaf-payments-shell .wp-heading-inline {
+    float: none;
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.nxtaf-payments-page .description,
+.nxtaf-payments-shell .description {
+    margin: 6px 0 14px;
+    max-width: 980px;
+    font-size: 13px;
+}
+
+.nxtaf-payments-page__notice,
+#nxtaf-payments-notice {
+    clear: both;
+    margin: 12px 0;
+}
+
+.nxtaf-payments-page__notice-area {
+    display: block;
+    margin: 0 20px 12px 2px;
+    padding: 0;
+}
+
+.nxtaf-payments-page__body {
+    clear: both;
+    display: block;
+    width: 100%;
+}
+
+.nxtaf-status-bar {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0 0 10px;
+}
+
+.nxtaf-status-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+}
+
+.nxtaf-status-tabs li {
+    margin: 0;
+}
+
+.nxtaf-status-tabs a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.nxtaf-status-bar__actions,
+.nxtaf-toolbar__filters,
+.nxtaf-payments-page__actions,
+.nxtaf-payments-page__footer-actions,
+.nxtaf-payments-selection-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.nxtaf-payments-page__actions {
+    justify-content: flex-end;
+}
+
+.nxtaf-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 0 12px;
+    padding: 10px 12px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-toolbar__filters input[type="search"] {
+    width: 300px;
+}
+
+.nxtaf-toolbar input[type="search"],
+.nxtaf-toolbar select,
+.nxtaf-toolbar input[type="date"],
+.nxtaf-toolbar input[type="text"] {
+    min-height: 32px;
+    font-size: 12px;
+}
+
+.nxtaf-toolbar select {
+    min-width: 150px;
+}
+
+.nxtaf-column-chooser-wrap {
+    position: relative;
+}
+
+.nxtaf-column-chooser {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 30;
+    width: 300px;
+    padding: 12px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba( 0, 0, 0, 0.08 );
+}
+
+.nxtaf-column-chooser__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    max-height: 260px;
+    overflow: auto;
+    margin: 10px 0 12px;
+}
+
+.nxtaf-column-chooser__item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.nxtaf-column-chooser__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.nxtaf-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-table {
+    width: 100%;
+    min-width: 1680px;
+    margin: 0;
+    border: 0;
+    table-layout: auto;
+}
+
+.nxtaf-payment-create-table {
+    min-width: 1560px;
+}
+
+.nxtaf-payment-items-table {
+    min-width: 720px;
+}
+
+.nxtaf-table th,
+.nxtaf-table td {
+    vertical-align: top;
+    font-size: 12px;
+}
+
+.nxtaf-table th {
+    white-space: nowrap;
+}
+
+.nxtaf-table td {
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+.nxtaf-column--payment_number,
+.nxtaf-column--created_at,
+.nxtaf-column--updated_at,
+.nxtaf-column--paid_at,
+.nxtaf-column--paid_by,
+.nxtaf-column--payment_method,
+.nxtaf-column--status,
+.nxtaf-column--currency,
+.nxtaf-column--commission_count,
+.nxtaf-column--partial_refund_count {
+    white-space: nowrap;
+}
+
+.nxtaf-column--payment_number {
+    width: 150px;
+    min-width: 150px;
+}
+
+.nxtaf-column--created_at,
+.nxtaf-column--updated_at,
+.nxtaf-column--paid_at {
+    width: 150px;
+    min-width: 150px;
+}
+
+.nxtaf-column--affiliate {
+    width: 220px;
+    min-width: 220px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.nxtaf-column--gross_amount,
+.nxtaf-column--net_amount,
+.nxtaf-column--adjustment_amount {
+    width: 150px;
+    min-width: 150px;
+}
+
+.nxtaf-column--payment_method,
+.nxtaf-column--reference_number,
+.nxtaf-column--status,
+.nxtaf-column--currency {
+    width: 140px;
+    min-width: 140px;
+}
+
+.nxtaf-column--actions {
+    width: 140px;
+    min-width: 140px;
+}
+
+.nxtaf-column--reference_number {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.nxtaf-empty-state,
+.nxtaf-muted {
+    color: #646970;
+}
+
+.nxtaf-is-hidden {
+    display: none;
+}
+
+.nxtaf-status-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.nxtaf-status-badge--draft {
+    color: #996800;
+}
+
+.nxtaf-status-badge--hold {
+    color: #7b3fe4;
+}
+
+.nxtaf-status-badge--processing {
+    color: #135e96;
+}
+
+.nxtaf-status-badge--paid,
+.nxtaf-status-badge--approved {
+    color: #22713d;
+}
+
+.nxtaf-status-badge--cancelled,
+.nxtaf-status-badge--rejected,
+.nxtaf-status-badge--invalidated {
+    color: #b32d2e;
+}
+
+.nxtaf-payments-shell {
+    max-width: 1160px;
+}
+
+.nxtaf-payments-page__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 14px;
+}
+
+.nxtaf-payments-sections {
+    display: grid;
+    gap: 16px;
+}
+
+.nxtaf-payments-page__footer-actions {
+    margin: 16px 0 0;
+}
+
+.nxtaf-payments-section__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.nxtaf-payments-section {
+    padding: 16px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-payments-section h2 {
+    margin: 0 0 14px;
+    font-size: 16px;
+}
+
+.nxtaf-payments-grid {
+    display: grid;
+    grid-template-columns: repeat( auto-fit, minmax( 220px, 1fr ) );
+    gap: 14px 18px;
+}
+
+.nxtaf-payments-stack {
+    display: grid;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.nxtaf-payments-detail strong {
+    display: block;
+    margin: 0 0 4px;
+    font-size: 12px;
+}
+
+.nxtaf-payments-detail div {
+    font-size: 13px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.nxtaf-payments-summary {
+    display: grid;
+    grid-template-columns: repeat( auto-fit, minmax( 150px, 1fr ) );
+    gap: 10px;
+}
+
+.nxtaf-payments-summary__card {
+    padding: 10px 12px;
+    border: 1px solid #dcdcde;
+    background: #f6f7f7;
+}
+
+.nxtaf-payments-summary__label {
+    display: block;
+    margin: 0 0 4px;
+    font-size: 11px;
+    color: #50575e;
+}
+
+.nxtaf-payments-summary__value {
+    display: block;
+    font-size: 15px;
+    line-height: 1.25;
+}
+
+.nxtaf-payments-summary__card--total_original_display .nxtaf-payments-summary__value {
+    color: #135e96;
+}
+
+.nxtaf-payments-summary__card--total_invalidated_display .nxtaf-payments-summary__value {
+    color: #b32d2e;
+}
+
+.nxtaf-payments-summary__card--total_payable_display .nxtaf-payments-summary__value {
+    color: #22713d;
+}
+
+.nxtaf-selection-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding-left: 14px;
+    font-weight: 600;
+}
+
+.nxtaf-selection-toggle input[type="checkbox"] {
+    margin: 0;
+}
+
+.nxtaf-payment-create-table th.check-column,
+.nxtaf-payment-create-table td.check-column {
+    box-sizing: border-box;
+    width: 46px;
+    padding-left: 14px;
+    padding-right: 8px;
+    vertical-align: middle;
+}
+
+.nxtaf-payment-create-table th.check-column input[type="checkbox"],
+.nxtaf-payment-create-table td.check-column input[type="checkbox"] {
+    margin: 0;
+}
+
+.nxtaf-payments-selection-tools {
+    justify-content: space-between;
+    margin: 0 0 10px;
+}
+
+.nxtaf-payments-field label {
+    display: block;
+    margin: 0 0 6px;
+}
+
+.nxtaf-payments-field input[type="text"],
+.nxtaf-payments-field select,
+.nxtaf-payments-field textarea {
+    width: 100%;
+    max-width: 100%;
+}
+
+.nxtaf-payments-field textarea {
+    resize: vertical;
+}
+
+.nxtaf-payment-draft-form {
+    display: grid;
+    gap: 14px;
+}
+
+.nxtaf-payment-partial-flag {
+    display: inline-block;
+    margin: 0 0 4px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: #f0f6fc;
+    color: #135e96;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.nxtaf-payment-amount {
+    font-weight: 600;
+}
+
+.nxtaf-payment-amount--gross {
+    color: #135e96;
+}
+
+.nxtaf-payment-amount--adjustment {
+    color: #b26200;
+}
+
+.nxtaf-payment-amount--net {
+    color: #22713d;
+}
+
+.nxtaf-row-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.nxtaf-button-danger {
+    color: #b32d2e;
+    border-color: #b32d2e;
+}
+
+.nxtaf-admin-modal[hidden] {
+    display: none;
+}
+
+.nxtaf-admin-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+}
+
+.nxtaf-admin-modal__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba( 0, 0, 0, 0.45 );
+}
+
+.nxtaf-admin-modal__dialog {
+    position: relative;
+    z-index: 1;
+    width: min( 560px, calc( 100vw - 32px ) );
+    margin: 10vh auto 0;
+    padding: 18px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba( 0, 0, 0, 0.18 );
+}
+
+.nxtaf-admin-modal__title {
+    margin: 0;
+    font-size: 18px;
+}
+
+.nxtaf-admin-modal__body {
+    margin: 16px 0;
+}
+
+.nxtaf-admin-modal__field {
+    display: block;
+}
+
+.nxtaf-admin-modal__field[hidden] {
+    display: none !important;
+}
+
+.nxtaf-admin-modal__label,
+.nxtaf-admin-modal__textarea-label {
+    display: block;
+    margin: 0 0 8px;
+    font-weight: 600;
+}
+
+.nxtaf-admin-modal__field input,
+.nxtaf-admin-modal__field textarea {
+    width: 100%;
+    max-width: 100%;
+}
+
+.nxtaf-admin-modal__field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.nxtaf-payment-modal__method select {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+.nxtaf-admin-modal__message {
+    margin: 0 0 14px;
+    color: #50575e;
+}
+
+.nxtaf-admin-modal__error {
+    margin: 10px 0 0;
+    color: #b32d2e;
+}
+
+.nxtaf-admin-modal__footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+@media screen and ( max-width: 782px ) {
+    .nxtaf-status-bar,
+    .nxtaf-payments-page__header,
+    .nxtaf-payments-selection-tools {
+        flex-direction: column;
+    }
+
+    .nxtaf-column-chooser {
+        left: 0;
+        right: auto;
+        width: min( 300px, calc( 100vw - 48px ) );
+    }
+
+    .nxtaf-toolbar__filters input[type="search"] {
+        width: 100%;
+    }
+}

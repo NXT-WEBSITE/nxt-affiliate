@@ -1,0 +1,241 @@
+.nxtaf-upgrade-page {
+    max-width: 1200px;
+}
+
+.nxtaf-upgrade-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0 10px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+.nxtaf-upgrade-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nxtaf-upgrade-topbar-logo {
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.nxtaf-upgrade-topbar-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.nxtaf-upgrade-topbar-logo-letter {
+    color: #0274be;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.nxtaf-upgrade-topbar-title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.nxtaf-upgrade-topbar-link {
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    color: #111827;
+    background: #f9fafb;
+}
+
+.nxtaf-upgrade-topbar-link:hover,
+.nxtaf-upgrade-topbar-link:focus {
+    background: #0274be;
+    color: #ffffff;
+    border-color: #0274be;
+}
+
+.nxtaf-upgrade-title {
+    font-size: 26px;
+    margin: 18px 0 6px;
+    text-align: center;
+}
+
+.nxtaf-upgrade-subtitle {
+    font-size: 14px;
+    max-width: 760px;
+    margin: 0 auto 24px;
+    color: #555d66;
+    text-align: center;
+    line-height: 1.65;
+}
+
+.nxtaf-upgrade-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+@media (max-width: 900px) {
+    .nxtaf-upgrade-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.nxtaf-addon-card {
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+    cursor: pointer;
+}
+
+.nxtaf-addon-card:hover,
+.nxtaf-addon-card:focus-within {
+    border-color: #0274be;
+    box-shadow: 0 12px 24px rgba(2, 116, 190, 0.1);
+    transform: translateY(-2px);
+}
+
+.nxtaf-addon-card-inner {
+    padding: 22px 22px 18px;
+    display: flex;
+    flex-direction: column;
+    min-height: 280px;
+}
+
+.nxtaf-addon-icon-wrap {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.nxtaf-addon-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(2, 116, 190, 0.14) 0%, rgba(90, 165, 216, 0.2) 100%);
+}
+
+.nxtaf-addon-icon-img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    display: block;
+}
+
+.nxtaf-addon-icon-letter {
+    color: #0274be;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.nxtaf-addon-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.nxtaf-addon-badge-pro {
+    background: rgba(2, 116, 190, 0.12);
+    color: #0274be;
+}
+
+.nxtaf-addon-badge-free {
+    background: rgba(2, 116, 190, 0.08);
+    color: #1f4c72;
+}
+
+.nxtaf-addon-name {
+    font-size: 18px;
+    margin: 0 0 4px;
+}
+
+.nxtaf-addon-author {
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 12px;
+}
+
+.nxtaf-addon-author a {
+    color: #0274be;
+    text-decoration: none;
+}
+
+.nxtaf-addon-author a:hover,
+.nxtaf-addon-author a:focus {
+    text-decoration: underline;
+}
+
+.nxtaf-addon-desc {
+    font-size: 13px;
+    color: #4b5563;
+    margin: 0 0 18px;
+    max-width: 520px;
+}
+
+.nxtaf-addon-footer {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.nxtaf-addon-cta-secondary {
+    font-size: 12px;
+    text-decoration: none;
+    color: #0274be;
+    font-weight: 500;
+}
+
+.nxtaf-addon-cta-secondary:hover,
+.nxtaf-addon-cta-secondary:focus {
+    text-decoration: underline;
+    color: #0274be;
+}
+
+.nxtaf-addon-cta-primary {
+    padding: 1px 16px !important;
+    border-radius: 4px !important;
+    font-size: 13px !important;
+    background: #0274be !important;
+    border-color: #0274be !important;
+    color: #ffffff !important;
+}
+
+.nxtaf-addon-cta-primary:hover,
+.nxtaf-addon-cta-primary:focus {
+    background: #ffffff !important;
+    color: #0274be !important;
+    border-color: #0274be !important;
+}
+
+.nxtaf-addon-cta-primary.is-disabled,
+.nxtaf-addon-cta-primary.is-disabled:hover,
+.nxtaf-addon-cta-primary.is-disabled:focus {
+    background: #f3f4f6 !important;
+    border-color: #d1d5db !important;
+    color: #6b7280 !important;
+    cursor: default !important;
+    box-shadow: none !important;
+}

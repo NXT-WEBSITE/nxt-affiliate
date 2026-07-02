@@ -499,6 +499,98 @@
     line-height: 1.45;
 }
 
+.nxtaf-status-history {
+    display: grid;
+    gap: 10px;
+}
+
+.nxtaf-status-history__item {
+    display: grid;
+    gap: 6px;
+    padding: 10px;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.nxtaf-status-history__summary,
+.nxtaf-status-history__reason {
+    display: grid;
+    gap: 3px;
+}
+
+.nxtaf-admin-modal[hidden] {
+    display: none !important;
+}
+
+.nxtaf-admin-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+}
+
+.nxtaf-admin-modal__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.nxtaf-admin-modal__dialog {
+    position: relative;
+    width: min(520px, calc(100% - 32px));
+    margin: 10vh auto 0;
+    padding: 20px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.18);
+}
+
+.nxtaf-admin-modal__title {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.nxtaf-admin-modal__body {
+    display: grid;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.nxtaf-admin-modal__field {
+    display: grid;
+    gap: 6px;
+}
+
+.nxtaf-admin-modal__label {
+    font-weight: 600;
+}
+
+.nxtaf-admin-modal__field textarea,
+.nxtaf-admin-modal__field input,
+.nxtaf-admin-modal__field select {
+    width: 100%;
+}
+
+.nxtaf-admin-modal__field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.nxtaf-admin-modal__error {
+    margin: 0;
+    color: #b32d2e;
+}
+
+.nxtaf-admin-modal__footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 16px;
+}
+
 @media (max-width: 960px) {
     .nxtaf-status-bar__actions,
     .nxtaf-toolbar__bulk,

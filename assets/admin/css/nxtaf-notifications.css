@@ -1,0 +1,223 @@
+.nxtaf-notifications-page .nxtaf-toolbar,
+.nxtaf-notification-view-page .nxtaf-payments-page__header {
+    margin-top: 16px;
+}
+
+.nxtaf-notifications-page .nxtaf-toolbar__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.nxtaf-notifications-actions {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.nxtaf-notification-preview {
+    max-width: 760px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    overflow: auto;
+}
+
+.nxtaf-status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #f0f0f1;
+    color: #1d2327;
+}
+
+.nxtaf-status-badge--sent {
+    background: #edfaef;
+    color: #046b24;
+}
+
+.nxtaf-status-badge--failed {
+    background: #fcf0f1;
+    color: #8a2424;
+}
+
+.nxtaf-status-badge--pending {
+    background: #eef4ff;
+    color: #004a7c;
+}
+
+.nxtaf-settings-email-shell {
+    margin-top: 16px;
+}
+
+.nxtaf-settings-email-list {
+    margin-top: 16px;
+}
+
+.nxtaf-settings-email-global {
+    margin-top: 24px;
+    max-width: 980px;
+}
+
+.nxtaf-settings-email-manage {
+    max-width: 980px;
+}
+
+.nxtaf-settings-email-global .form-table th,
+.nxtaf-settings-email-global .form-table td,
+.nxtaf-settings-email-manage .form-table th,
+.nxtaf-settings-email-manage .form-table td {
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.nxtaf-settings-email-global .form-table input[type="text"],
+.nxtaf-settings-email-global .form-table input[type="email"],
+.nxtaf-settings-email-global .form-table input[type="number"],
+.nxtaf-settings-email-global .form-table textarea,
+.nxtaf-settings-email-global .form-table select,
+.nxtaf-settings-email-manage .form-table input[type="text"],
+.nxtaf-settings-email-manage .form-table input[type="email"],
+.nxtaf-settings-email-manage .form-table input[type="number"],
+.nxtaf-settings-email-manage .form-table textarea,
+.nxtaf-settings-email-manage .form-table select {
+    max-width: 600px;
+    width: 100%;
+}
+
+.nxtaf-settings-email-manage .form-table .wp-editor-wrap {
+    max-width: 760px;
+}
+
+.nxtaf-settings-email-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.nxtaf-settings-email-actions .submit {
+    margin: 0;
+    padding: 0;
+}
+
+.nxtaf-settings-email-actions .button {
+    margin: 0;
+}
+
+.nxtaf-settings-email-logo-picker {
+    max-width: 600px;
+}
+
+.nxtaf-settings-email-logo-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 162px;
+    padding: 16px;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.nxtaf-settings-email-logo-preview img {
+    display: block;
+    max-width: 100%;
+    max-height: 120px;
+    height: auto;
+}
+
+.nxtaf-settings-email-logo-preview.has-image .nxtaf-settings-email-logo-placeholder {
+    display: none;
+}
+
+.nxtaf-settings-email-logo-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.nxtaf-settings-email-global .wp-picker-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nxtaf-settings-email-global .wp-picker-holder {
+    position: absolute;
+    z-index: 20;
+}
+
+.nxtaf-settings-email-preview {
+    margin-top: 20px;
+}
+
+.nxtaf-settings-email-placeholders {
+    margin-top: 20px;
+}
+
+.nxtaf-settings-email-placeholder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+    max-width: 900px;
+}
+
+.nxtaf-settings-email-placeholder {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+}
+
+.nxtaf-settings-email-placeholder code {
+    font-size: 13px;
+}
+
+.nxtaf-settings-email-placeholder span {
+    color: #50575e;
+}
+
+.nxtaf-settings-email-manage td.is-disabled {
+    opacity: 0.7;
+}
+
+.nxtaf-settings-email-preview-modes {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.nxtaf-settings-email-preview-modes .button.is-active {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+}
+
+.nxtaf-settings-email-preview-frame {
+    max-width: 760px;
+    transition: max-width 0.2s ease;
+}
+
+.nxtaf-settings-email-preview-frame.is-mobile {
+    max-width: 390px;
+}
+
+.nxtaf-settings-email-preview-frame iframe {
+    width: 100%;
+    min-height: 520px;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: #fff;
+}

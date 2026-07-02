@@ -1,0 +1,22 @@
+#toplevel_page_nxtaf-dashboard .wp-menu-image {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#adminmenu .wp-submenu a[href*="page=nxtaf-upgrade"] {
+    display: block;
+    margin: 8px 12px 12px;
+    border-radius: 4px;
+    background: #0274be;
+    color: #ffffff !important;
+    font-weight: 600;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#adminmenu .wp-submenu a[href*="page=nxtaf-upgrade"]:hover,
+#adminmenu .wp-submenu a[href*="page=nxtaf-upgrade"]:focus {
+    background: #ffffff;
+    color: #0274be !important;
+}

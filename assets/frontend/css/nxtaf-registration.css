@@ -133,6 +133,12 @@
     box-shadow: 0 0 0 1px #2563eb;
 }
 
+.nxtaf-field input[readonly] {
+    background: #f8fafc;
+    color: #475569;
+    cursor: not-allowed;
+}
+
 .nxtaf-field textarea {
     min-height: 92px;
     resize: vertical;
@@ -217,6 +223,37 @@
 
 .nxtaf-form-actions {
     margin-top: 16px;
+}
+
+.nxtaf-submit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid #0274be;
+    border-radius: 7px;
+    background: #0274be;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nxtaf-submit-button:hover,
+.nxtaf-submit-button:focus {
+    background: #015a93;
+    border-color: #015a93;
+    color: #fff;
+    text-decoration: none;
+}
+
+.nxtaf-submit-button:disabled,
+.nxtaf-submit-button.is-busy {
+    opacity: 0.8;
+    cursor: wait;
 }
 
 .nxtaf-submit-button.is-busy {

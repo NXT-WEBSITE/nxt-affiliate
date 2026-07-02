@@ -1,0 +1,340 @@
+.nxtaf-tracking-page,
+.nxtaf-tracking-shell {
+    max-width: 100%;
+}
+
+.nxtaf-tracking-page .wp-heading-inline,
+.nxtaf-tracking-shell .wp-heading-inline {
+    float: none;
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.nxtaf-tracking-page .description,
+.nxtaf-tracking-shell .description {
+    margin: 6px 0 14px;
+    max-width: 980px;
+    font-size: 13px;
+}
+
+.nxtaf-status-bar {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0 0 10px;
+}
+
+.nxtaf-status-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+}
+
+.nxtaf-status-tabs li {
+    margin: 0;
+}
+
+.nxtaf-status-tabs a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.nxtaf-status-bar__actions,
+.nxtaf-toolbar__filters,
+.nxtaf-tracking-page__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.nxtaf-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 0 12px;
+    padding: 10px 12px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-toolbar__filters input[type="search"] {
+    width: 260px;
+}
+
+.nxtaf-toolbar input[type="search"],
+.nxtaf-toolbar select,
+.nxtaf-toolbar input[type="date"] {
+    min-height: 32px;
+    font-size: 12px;
+}
+
+.nxtaf-toolbar select {
+    min-width: 150px;
+}
+
+.nxtaf-column-chooser-wrap {
+    position: relative;
+}
+
+.nxtaf-column-chooser {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 30;
+    width: 280px;
+    padding: 12px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-column-chooser__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    max-height: 260px;
+    overflow: auto;
+    margin: 10px 0 12px;
+}
+
+.nxtaf-column-chooser__item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.nxtaf-column-chooser__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.nxtaf-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-table {
+    table-layout: auto;
+    width: 100%;
+    min-width: 1880px;
+    margin: 0;
+    border: 0;
+}
+
+.nxtaf-table th,
+.nxtaf-table td {
+    vertical-align: top;
+    font-size: 12px;
+}
+
+.nxtaf-table th {
+    white-space: nowrap;
+}
+
+.nxtaf-table td {
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+.nxtaf-column--tracking_number {
+    width: 140px;
+    min-width: 140px;
+}
+
+.nxtaf-column--created_at,
+.nxtaf-column--updated_at {
+    width: 150px;
+    min-width: 150px;
+}
+
+.nxtaf-column--affiliate {
+    width: 210px;
+    min-width: 210px;
+}
+
+.nxtaf-column--coupon_code_snapshot {
+    width: 170px;
+    min-width: 170px;
+}
+
+.nxtaf-column--order_id,
+.nxtaf-column--coupon_id,
+.nxtaf-column--affiliate_id,
+.nxtaf-column--customer_id {
+    width: 110px;
+    min-width: 110px;
+}
+
+.nxtaf-column--customer {
+    width: 220px;
+    min-width: 220px;
+}
+
+.nxtaf-column--source_type,
+.nxtaf-column--status,
+.nxtaf-column--reason_code {
+    width: 130px;
+    min-width: 130px;
+}
+
+.nxtaf-column--notes_preview {
+    width: 180px;
+    min-width: 180px;
+}
+
+.nxtaf-column--actions {
+    width: 90px;
+    min-width: 90px;
+}
+
+.nxtaf-column--affiliate,
+.nxtaf-column--coupon_code_snapshot,
+.nxtaf-column--customer,
+.nxtaf-column--notes_preview {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.nxtaf-column--tracking_number,
+.nxtaf-column--created_at,
+.nxtaf-column--updated_at,
+.nxtaf-column--order_id,
+.nxtaf-column--coupon_id,
+.nxtaf-column--affiliate_id,
+.nxtaf-column--customer_id,
+.nxtaf-column--source_type,
+.nxtaf-column--status,
+.nxtaf-column--reason_code,
+.nxtaf-column--actions {
+    white-space: nowrap;
+}
+
+.nxtaf-empty-state,
+.nxtaf-muted {
+    color: #646970;
+}
+
+.nxtaf-is-hidden {
+    display: none;
+}
+
+.nxtaf-status-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.nxtaf-status-badge--tracked {
+    color: #22713d;
+}
+
+.nxtaf-status-badge--rejected,
+.nxtaf-status-badge--invalidated {
+    color: #b32d2e;
+}
+
+.nxtaf-tracking-shell {
+    max-width: 1040px;
+}
+
+.nxtaf-tracking-page__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 14px;
+}
+
+.nxtaf-tracking-sections {
+    display: grid;
+    gap: 12px;
+}
+
+.nxtaf-tracking-section {
+    padding: 14px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-tracking-section h2 {
+    margin: 0 0 12px;
+    font-size: 15px;
+}
+
+.nxtaf-tracking-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 18px;
+}
+
+.nxtaf-tracking-detail strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12px;
+}
+
+.nxtaf-tracking-detail div {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.nxtaf-tracking-meta {
+    margin: 0;
+    padding: 12px;
+    overflow: auto;
+    border: 1px solid #dcdcde;
+    background: #f6f7f7;
+    font-size: 12px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.nxtaf-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+@media (max-width: 960px) {
+    .nxtaf-status-bar,
+    .nxtaf-tracking-page__header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nxtaf-tracking-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 782px) {
+    .nxtaf-toolbar {
+        padding: 10px;
+    }
+
+    .nxtaf-toolbar__filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nxtaf-toolbar__filters input[type="search"],
+    .nxtaf-toolbar__filters select,
+    .nxtaf-toolbar__filters input[type="date"],
+    .nxtaf-tracking-page__actions .button {
+        width: 100%;
+    }
+}

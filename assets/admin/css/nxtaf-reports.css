@@ -1,0 +1,241 @@
+.nxtaf-reports-page .description {
+    max-width: 980px;
+}
+
+.nxtaf-reports-tabs {
+    margin: 14px 0 0;
+}
+
+.nxtaf-reports-toolbar {
+    margin-top: 14px;
+}
+
+.nxtaf-reports-toolbar__custom-dates {
+    display: none;
+    gap: 8px;
+}
+
+.nxtaf-reports-toolbar__custom-dates.is-visible {
+    display: inline-flex;
+}
+
+.nxtaf-reports-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+    margin: 14px 0;
+}
+
+.nxtaf-report-card,
+.nxtaf-report-panel {
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.nxtaf-report-card {
+    padding: 12px 14px;
+    border-left: 4px solid #1d4ed8;
+}
+
+.nxtaf-report-card--green {
+    border-left-color: #15803d;
+}
+
+.nxtaf-report-card--red {
+    border-left-color: #b42318;
+}
+
+.nxtaf-report-card--amber {
+    border-left-color: #b45309;
+}
+
+.nxtaf-report-card__label {
+    margin: 0 0 4px;
+    color: #50575e;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.nxtaf-report-card__value {
+    margin: 0;
+    color: #1d2327;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    word-break: break-word;
+}
+
+.nxtaf-report-card__description {
+    margin: 6px 0 0;
+    color: #646970;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.nxtaf-reports-charts,
+.nxtaf-reports-tables {
+    display: grid;
+    gap: 16px;
+    margin: 0 0 16px;
+}
+
+.nxtaf-reports-charts {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.nxtaf-report-panel__header {
+    padding: 14px 16px 0;
+}
+
+.nxtaf-report-panel__header h2 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.nxtaf-report-panel__header .description {
+    margin: 4px 0 0;
+    font-size: 12px;
+}
+
+.nxtaf-report-chart {
+    position: relative;
+    min-height: 240px;
+    padding: 14px 16px 16px;
+}
+
+.nxtaf-report-chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.nxtaf-report-chart__empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+    color: #646970;
+    font-size: 13px;
+}
+
+.nxtaf-report-chart__legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 10px 0 0;
+}
+
+.nxtaf-report-chart__legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #50575e;
+    font-size: 12px;
+}
+
+.nxtaf-report-chart__legend-swatch {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+}
+
+.nxtaf-report-chart__axis-label {
+    fill: #646970;
+    font-size: 11px;
+}
+
+.nxtaf-report-chart__grid {
+    stroke: #e5e7eb;
+    stroke-width: 1;
+}
+
+.nxtaf-report-chart__line {
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.nxtaf-report-chart__point {
+    stroke: #fff;
+    stroke-width: 2;
+    cursor: pointer;
+}
+
+.nxtaf-report-chart__point.is-active {
+    r: 5;
+}
+
+.nxtaf-report-chart__tooltip {
+    position: absolute;
+    z-index: 2;
+    display: none;
+    min-width: 120px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: rgba(29, 35, 39, 0.94);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    color: #fff;
+    font-size: 11px;
+    line-height: 1.45;
+    pointer-events: none;
+    transform: translate(12px, -12px);
+}
+
+.nxtaf-report-chart__tooltip.is-visible {
+    display: block;
+}
+
+.nxtaf-report-chart__tooltip-label {
+    display: block;
+    margin: 0 0 2px;
+    color: rgba(255, 255, 255, 0.78);
+    font-weight: 500;
+}
+
+.nxtaf-report-chart__tooltip-series {
+    display: block;
+    margin: 0 0 2px;
+    font-weight: 600;
+}
+
+.nxtaf-report-chart__tooltip-value {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.nxtaf-report-table {
+    min-width: 100%;
+    margin: 0;
+    border: 0;
+}
+
+.nxtaf-report-table th,
+.nxtaf-report-table td {
+    font-size: 12px;
+    vertical-align: top;
+}
+
+@media (max-width: 782px) {
+    .nxtaf-reports-toolbar__custom-dates,
+    .nxtaf-reports-toolbar .nxtaf-toolbar__filters {
+        width: 100%;
+    }
+
+    .nxtaf-reports-toolbar__custom-dates input[type="date"] {
+        flex: 1 1 160px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .nxtaf-reports-page--overview .nxtaf-reports-cards {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .nxtaf-reports-page--payments .nxtaf-reports-cards {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+}
